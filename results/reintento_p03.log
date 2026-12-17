@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<string>", line 11, in <module>
+    res=l.correr_en_paralelo(work,2)
+TypeError: correr_en_paralelo() missing 1 required positional argument: 'timeout'
+SALIDA 1
+INICIO 9 PVT
+  [1/9] p03_reintento/tt_1p80V_27C  ok  (15 s)  transcurrido 0.2 min
+  [2/9] p03_reintento/ss_1p62V_125C  ok  (15 s)  transcurrido 0.3 min
+  [3/9] p03_reintento/ff_1p98V_m40C  ok  (28 s)  transcurrido 0.7 min
+  [4/9] p03_reintento/sf_1p98V_m40C  ok  (31 s)  transcurrido 0.8 min
+  [5/9] p03_reintento/ff_1p98V_125C  ok  (14 s)  transcurrido 0.9 min
+  [6/9] p03_reintento/sf_1p62V_125C  ok  (12 s)  transcurrido 1.0 min
+  [7/9] p03_reintento/fs_1p62V_125C  ok  (11 s)  transcurrido 1.2 min
+  [8/9] p03_reintento/fs_1p98V_m40C  ok  (17 s)  transcurrido 1.4 min
+  [9/9] p03_reintento/ss_1p62V_m40C  ok  (34 s)  transcurrido 1.5 min
+TERMINADO 9 filas 9 ok
+SALIDA 0

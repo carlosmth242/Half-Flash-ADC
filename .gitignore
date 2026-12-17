@@ -1,0 +1,5 @@
+# Raw simulation output is large (the full run was ~4 GB) and is not tracked
+*.raw
+*.zip
+__pycache__/
+*.pyc
